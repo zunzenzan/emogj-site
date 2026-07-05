@@ -1,0 +1,67 @@
+# emogj — onlinewebone
+
+Sito per la raccolta di emoji, creato da **Nico Raider** — Webmaster **NSO**.
+
+## Come funziona
+
+Tutto quello che devi fare è **buttare le immagini nella cartella `emogj/`**.
+Il sito le legge da solo (controlla ogni 3 secondi) e le mostra in home, ognuna
+con due pulsanti: **Copia link** e **Scarica**.
+
+Formati supportati: `.png` `.jpg` `.jpeg` `.gif` `.webp` `.svg`
+
+Il nome mostrato sotto ogni emoji è il nome del file (senza estensione), quindi
+`felice.png` diventa "felice". Rinomina i file come preferisci prima di
+caricarli.
+
+## Avvio in locale
+
+Serve [Node.js](https://nodejs.org) installato (versione 18 o superiore).
+
+```bash
+cd emogj-site
+npm install
+npm start
+```
+
+Poi apri **http://localhost:3000** nel browser.
+
+A questo punto basta copiare un'immagine dentro la cartella `emogj/` (anche
+mentre il sito è aperto): comparirà da sola nella pagina, senza bisogno di
+riavviare nulla né di toccare il codice.
+
+## Struttura del progetto
+
+```
+emogj-site/
+├── emogj/              ← metti qui le tue immagini emoji
+├── public/
+│   ├── index.html
+│   ├── style.css
+│   └── script.js
+├── server.js            ← legge la cartella emogj e serve il sito
+├── package.json
+└── README.md
+```
+
+## Come pubblicarlo online
+
+Questo è un piccolo sito Node.js/Express, quindi va ospitato su un servizio
+che esegue Node (non un semplice hosting statico), ad esempio:
+
+- **Render** / **Railway** / **Fly.io** — collega la repo, comando di avvio
+  `npm start`, e il servizio resta sempre acceso.
+- **VPS proprio** — carica la cartella, esegui `npm install && npm start`
+  (consigliato usare `pm2` per tenerlo attivo).
+
+Ricorda: la cartella `emogj/` deve rimanere sul server e restare scrivibile,
+così puoi continuare a caricarci dentro nuove immagini (via FTP, SFTP o un
+pannello file del tuo hosting) e vederle comparire in automatico sul sito.
+
+## Personalizzazione veloce
+
+- **Titolo e testi**: modifica `public/index.html`.
+- **Colori e stile**: tutte le variabili di colore sono in cima a
+  `public/style.css` (`:root { --pink, --violet, --cyan, --yellow ... }`).
+- **Frequenza di aggiornamento automatico**: in `public/script.js`, cambia
+  `setInterval(fetchEmoji, 3000)` (il numero è in millisecondi).
