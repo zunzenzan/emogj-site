@@ -152,3 +152,11 @@ async function fetchEmoji(){
 
 fetchEmoji();
 setInterval(fetchEmoji, 3000); // controlla la cartella /emogj ogni 3 secondi
+console.log(
+    "%c═══════════════════════════════════════\n%c  onlinewebone.com  %cProfessional Chat Solution\n%c  Developed by Nico Raider - Webmaster\n%c═══════════════════════════════════════",
+    "color: #e74c3c; font-size: 14px;",
+    "color: #e74c3c; font-size: 22px; font-weight: bold;",
+    "color: #555; font-size: 13px; font-style: italic;",
+    "color: #888; font-size: 12px;",
+    "color: #e74c3c; font-size: 14px;"
+);
