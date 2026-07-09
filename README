@@ -65,3 +65,7 @@ pannello file del tuo hosting) e vederle comparire in automatico sul sito.
   `public/style.css` (`:root { --pink, --violet, --cyan, --yellow ... }`).
 - **Frequenza di aggiornamento automatico**: in `public/script.js`, cambia
   `setInterval(fetchEmoji, 3000)` (il numero è in millisecondi).
+puoi usere le CDN 
+ESEMPIO 1  https://raw.githubusercontent.com/zunzenzan/emogj-site/main/emogj/NOMEemogj.GIF  
+ESEMPIO 2  https://cdn.jsdelivr.net/gh/zunzenzan/emogj-site@main/emogj/NOMEemogj.GIF
+
