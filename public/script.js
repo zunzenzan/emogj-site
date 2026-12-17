@@ -7,6 +7,7 @@
   const REFRESH_MS = 5000;              // solo in modalità server Node
   const GITHUB_REPO = "zunzenzan/emogj-site"; // per i link CDN
   const CDN = `https://cdn.jsdelivr.net/gh/${GITHUB_REPO}@main/emogj/`;
+  const RAW = `https://raw.githubusercontent.com/${GITHUB_REPO}/main/emogj/`;
 
   // ---- Stato -----------------------------------------------------------
   let all = [], view = [], page = 1, query = "", type = "all";
@@ -18,7 +19,8 @@
   // ---- Utilità ---------------------------------------------------------
   const ext = (f) => f.split(".").pop().toLowerCase();
   const pretty = (n) => n.replace(/[-_]+/g, " ").replace(/\s+/g, " ").trim();
-  const absUrl = (e) => liveServer ? new URL(e.url, location.href).href : CDN + encodeURIComponent(e.file);
+  const absUrl = (e) => CDN + encodeURIComponent(e.file);
+  const rawUrl = (e) => RAW + encodeURIComponent(e.file);
   const esc = (s) => s.replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 
   function toast(msg) {
@@ -145,6 +147,7 @@
     $("modalTitle").textContent = e.label;
     $("modalMeta").textContent = `${e.file} · ${e.ext.toUpperCase()}${e.size ? " · " + (e.size / 1024).toFixed(0) + " KB" : ""}`;
     $("modalUrl").value = absUrl(e);
+    $("modalRaw").value = rawUrl(e);
     if (!modal.open) modal.showModal();
     history.replaceState(null, "", "#" + encodeURIComponent(e.file));
   }
@@ -188,7 +191,8 @@
     const e = view[modalIndex];
     copy(`<img src="${$("modalUrl").value}" alt="${esc(e.label)}" width="64">`, "Codice HTML copiato!");
   };
-  $("modalUrl").onfocus = (ev) => ev.target.select();
+  document.querySelectorAll(".cdn-field input").forEach((i) => i.onfocus = () => i.select());
+  document.querySelectorAll("[data-copy]").forEach((b) => b.onclick = (ev) => { ev.preventDefault(); copy($(b.dataset.copy).value); });
   modal.addEventListener("click", (ev) => { if (ev.target === modal) closeModal(); });
 
   document.addEventListener("keydown", (ev) => {

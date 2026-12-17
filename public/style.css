@@ -118,3 +118,4 @@ main,.site-footer{position:relative;z-index:1}
 }
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 :focus-visible{outline:2px solid var(--cyan);outline-offset:2px}
+.cdn-row{display:flex;gap:6px;margin-top:6px}.cdn-row input{margin-top:0!important;flex:1;min-width:0}.cdn-row .btn{padding:0 14px}
