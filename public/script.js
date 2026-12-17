@@ -3,7 +3,7 @@
   "use strict";
 
   // ---- Configurazione --------------------------------------------------
-  const PER_PAGE = 60;
+  const PER_PAGE = 36; // 6 x 6
   const REFRESH_MS = 5000;              // solo in modalità server Node
   const GITHUB_REPO = "zunzenzan/emogj-site"; // per i link CDN
   const CDN = `https://cdn.jsdelivr.net/gh/${GITHUB_REPO}@main/emogj/`;
@@ -63,14 +63,15 @@
   // ---- Dati ------------------------------------------------------------
   // 1) prova il server Node (/api/emoji), 2) altrimenti emoji.json (GitHub Pages / statico)
   async function load() {
-    let data;
+    let data, upd;
     try {
       const r = await fetch("api/emoji", { cache: "no-store" });
       if (!r.ok || !(r.headers.get("content-type") || "").includes("json")) throw 0;
       data = await r.json(); liveServer = true;
     } catch {
       const r = await fetch("emoji.json", { cache: "no-store" });
-      data = await r.json(); liveServer = false;
+      const j = await r.json(); liveServer = false;
+      data = Array.isArray(j) ? j : j.emoji; upd = j.updatedAt;
       data = data.map((e) => ({ ...e, url: e.url || "emogj/" + encodeURIComponent(e.file) }));
     }
     const sig = data.map((e) => e.file + e.addedAt).join("|");
@@ -78,6 +79,9 @@
     signature = sig;
     all = data.map((e) => ({ ...e, label: pretty(e.name), ext: ext(e.file) }));
     $("countBadge").textContent = `${all.length} emoji`;
+    const last = upd || Math.max(...all.map((e) => e.addedAt || 0));
+    if (last > 0) $("lastUpdate").textContent = new Date(last).toLocaleDateString("it-IT",
+      { weekday: "long", day: "numeric", month: "long", year: "numeric" });
     apply(false);
   }
 
@@ -148,6 +152,7 @@
     $("modalMeta").textContent = `${e.file} · ${e.ext.toUpperCase()}${e.size ? " · " + (e.size / 1024).toFixed(0) + " KB" : ""}`;
     $("modalUrl").value = absUrl(e);
     $("modalRaw").value = rawUrl(e);
+    $("modalCode").textContent = `<img src="${absUrl(e)}" alt="${e.label}" width="64" height="64">`;
     if (!modal.open) modal.showModal();
     history.replaceState(null, "", "#" + encodeURIComponent(e.file));
   }
@@ -187,10 +192,7 @@
   $("modalNext").onclick = () => openModal(modalIndex + 1);
   $("modalDownload").onclick = () => download(view[modalIndex]);
   $("modalCopy").onclick = () => copy($("modalUrl").value);
-  $("modalCopyHtml").onclick = () => {
-    const e = view[modalIndex];
-    copy(`<img src="${$("modalUrl").value}" alt="${esc(e.label)}" width="64">`, "Codice HTML copiato!");
-  };
+  $("modalCopyHtml").onclick = () => copy($("modalCode").textContent, "Codice HTML copiato! ✅");
   document.querySelectorAll(".cdn-field input").forEach((i) => i.onfocus = () => i.select());
   document.querySelectorAll("[data-copy]").forEach((b) => b.onclick = (ev) => { ev.preventDefault(); copy($(b.dataset.copy).value); });
   modal.addEventListener("click", (ev) => { if (ev.target === modal) closeModal(); });

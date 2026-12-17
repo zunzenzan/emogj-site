@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>emogj — Gif emoji gratis da scaricare | onlinewebone.com</title>
   <meta name="description" content="emogj: raccolta di emoji e GIF animate. Cerca, guarda l'anteprima, copia il link o scarica in un click.">
-  <meta name="theme-color" content="#14121f">
+  <meta name="theme-color" content="#0b1226">
   <meta property="og:title" content="emogj — Gif emoji gratis">
   <meta property="og:description" content="Cerca, copia il link o scarica le tue emoji preferite.">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🫠</text></svg>">
@@ -61,6 +61,7 @@
   <footer class="site-footer">
     <div class="wrap footer-inner">
       <p>© <span id="year"></span> <strong>onlinewebone.com</strong> — tutte le emoji volano gratis 🕊️</p>
+      <p class="footer-update">🕒 Ultimo aggiornamento: <strong id="lastUpdate">…</strong></p>
       <p class="footer-credit">Creato da <strong>Nico Raider</strong> · Webmaster <strong>NSO</strong></p>
     </div>
   </footer>
@@ -76,7 +77,10 @@
     <div class="modal-actions">
       <button class="btn btn-download big" id="modalDownload">⬇ Scarica</button>
       <button class="btn btn-copy big" id="modalCopy">🔗 Copia link</button>
-      <button class="btn btn-ghost big" id="modalCopyHtml">&lt;/&gt; Copia HTML</button>
+    </div>
+    <div class="code-box">
+      <div class="code-head"><span>&lt;/&gt; Codice HTML</span><button class="btn btn-copy" id="modalCopyHtml">Copia codice</button></div>
+      <pre><code id="modalCode"></code></pre>
     </div>
     <label class="cdn-field">Esempio 1 — GitHub raw
       <span class="cdn-row"><input id="modalRaw" readonly><button class="btn btn-copy" data-copy="modalRaw">Copia</button></span>
