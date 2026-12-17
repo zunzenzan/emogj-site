@@ -1,50 +1,33 @@
 const express = require("express");
 const fs = require("fs");
 const path = require("path");
+const { listEmoji, EMOJI_DIR } = require("./lib/list-emoji");
 
 const app = express();
 const PORT = process.env.PORT || 5000;
-
-const EMOJI_DIR = path.join(__dirname, "emogj");
 const PUBLIC_DIR = path.join(__dirname, "public");
 
-// Estensioni immagine supportate
-const VALID_EXT = [".png", ".jpg", ".jpeg", ".gif", ".webp", ".svg"];
+if (!fs.existsSync(EMOJI_DIR)) fs.mkdirSync(EMOJI_DIR, { recursive: true });
 
-// Assicura che la cartella emogj esista
-if (!fs.existsSync(EMOJI_DIR)) {
-  fs.mkdirSync(EMOJI_DIR, { recursive: true });
-}
-
-// API: restituisce la lista aggiornata delle emoji presenti nella cartella
+// API: lista aggiornata delle emoji (le più recenti prima)
 app.get("/api/emoji", (req, res) => {
-  fs.readdir(EMOJI_DIR, (err, files) => {
-    if (err) {
-      return res.status(500).json({ error: "Impossibile leggere la cartella emogj" });
-    }
-
-    const emoji = files
-      .filter((file) => VALID_EXT.includes(path.extname(file).toLowerCase()))
-      .map((file) => {
-        const stats = fs.statSync(path.join(EMOJI_DIR, file));
-        return {
-          name: path.basename(file, path.extname(file)),
-          file: file,
-          url: `/emogj/${encodeURIComponent(file)}`,
-          addedAt: stats.mtimeMs,
-        };
-      })
-      .sort((a, b) => b.addedAt - a.addedAt); // le piu' recenti prima
-
-    res.json(emoji);
-  });
+  try {
+    res.set("Cache-Control", "no-store").json(listEmoji());
+  } catch {
+    res.status(500).json({ error: "Impossibile leggere la cartella emogj" });
+  }
 });
 
-// Serve i file statici del frontend
-app.use(express.static(PUBLIC_DIR));
+// Download forzato: /download/nomefile.gif
+app.get("/download/:file", (req, res) => {
+  const file = path.basename(req.params.file);
+  const full = path.join(EMOJI_DIR, file);
+  if (!fs.existsSync(full)) return res.status(404).send("Non trovata");
+  res.download(full, file);
+});
 
-// Serve le immagini della cartella emogj
-app.use("/emogj", express.static(EMOJI_DIR));
+app.use(express.static(PUBLIC_DIR));
+app.use("/emogj", express.static(EMOJI_DIR, { maxAge: "7d" }));
 
 app.listen(PORT, () => {
   console.log(`✅ Sito emogj online su http://localhost:${PORT}`);
