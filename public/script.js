@@ -1,10 +1,218 @@
-const onlinewebone_nicoraider_0x53b4a1=onlinewebone_nicoraider_0xc988;(function(_0x3323f5,_0x563c98){const _0x3592ab=onlinewebone_nicoraider_0xc988,_0x412a35=_0x3323f5();while(!![]){try{const _0x696f82=-parseInt(_0x3592ab(0x153))/0x1+-parseInt(_0x3592ab(0x15b))/0x2+parseInt(_0x3592ab(0x10f))/0x3*(parseInt(_0x3592ab(0x119))/0x4)+parseInt(_0x3592ab(0x142))/0x5*(-parseInt(_0x3592ab(0xf9))/0x6)+-parseInt(_0x3592ab(0x16c))/0x7*(parseInt(_0x3592ab(0x144))/0x8)+parseInt(_0x3592ab(0x129))/0x9+parseInt(_0x3592ab(0x176))/0xa;if(_0x696f82===_0x563c98)break;else _0x412a35['push'](_0x412a35['shift']());}catch(_0xb4fc4c){_0x412a35['push'](_0x412a35['shift']());}}}(onlinewebone_nicoraider_0x4d22,0xca0e2));const onlinewebone_nicoraider_0x20d075=document[onlinewebone_nicoraider_0x53b4a1(0xdb)+onlinewebone_nicoraider_0x53b4a1(0x160)](onlinewebone_nicoraider_0x53b4a1(0x179)+onlinewebone_nicoraider_0x53b4a1(0x121)),onlinewebone_nicoraider_0x24de78=document[onlinewebone_nicoraider_0x53b4a1(0xdb)+onlinewebone_nicoraider_0x53b4a1(0x160)](onlinewebone_nicoraider_0x53b4a1(0x175)+'te'),onlinewebone_nicoraider_0x505f4e=document[onlinewebone_nicoraider_0x53b4a1(0xdb)+onlinewebone_nicoraider_0x53b4a1(0x160)](onlinewebone_nicoraider_0x53b4a1(0x173)),onlinewebone_nicoraider_0x58aa23=document[onlinewebone_nicoraider_0x53b4a1(0xdb)+onlinewebone_nicoraider_0x53b4a1(0x160)](onlinewebone_nicoraider_0x53b4a1(0x174)+onlinewebone_nicoraider_0x53b4a1(0x15c)),onlinewebone_nicoraider_0xfa93c5=document[onlinewebone_nicoraider_0x53b4a1(0xdb)+onlinewebone_nicoraider_0x53b4a1(0x160)](onlinewebone_nicoraider_0x53b4a1(0x174)+onlinewebone_nicoraider_0x53b4a1(0xea)),onlinewebone_nicoraider_0x5a42d4=0x4b;function onlinewebone_nicoraider_0x4d22(){const _0x58545f=['lMj0BI1JB3a','sw1WB3nZAwi','C2XPy2u','CMvTB3zLq2G','yNv0Dg9UiIa','BMfTzq','CKHMvw4','icaGica8yNu','y3jLyxrLrwW','mty3otbjuufvEeG','BKrLBgf5','mJq4yxzyrgP5','ic8+cIaGica','zciGAhjLzJ0','CgfNzs1IDg4','y2fYAwnHcIa','Bg9JyxrPB24','yM9KEq','C3jJpsi','BgvUz3rO','Cg9ZAxrPB24','zML4zwq','zwn0B3jbBgW','zw1LBNq','iIb0ExbLpsi','y29UC3rYDwm','mtm5mJG5mM9mCe1ItG','AwPUwxu','yxbWBhK','Dg9tDhjPBMC','Axntzwn1CMu','vvrwt0y','BvPyDge','yNrUlwnVChK','mtaXmJeYoeDmwg1wCq','B25uB3a','zxHLy0nVBw0','kYKRja','y29WEq','BNrcEuLK','Bwf4','BNmIpGOGica','q1bKuvO','y2fYzsbSzsa','y2f0y2G','l2e+cIaGica','C3rYAw5NAwy','y2XHC3nmAxm','C3rHCNq','z2v0rNvSBfK','DgzIAKK','mJq3mZq1AeTsyu5h','icaGicdWN5oliem','CxvLCNLtzwW','iIbHBhq9iG','rLLPyvK','y2vPBa','Egfmwgq','Dg9HC3q','CgfNAw5HDgK','zw1WDhLtDge','ndm5otCZntbSCKv2rxy','yNv0Dg9U','DvLusuK','z2fSBgvYEuC','ywrK','Dg9Y','icaGpgLTzYa','C2vHCMnO','ywrKrxzLBNq','tfv2teS','CvbeBxi','ihjPDxnJAxq','y2XPy2S','DhrVBIbJBge','zM9YrwfJAa','zwfY','yvjNs28','yxbWzw5Kq2G','q29UDgv4Da','ywrKzwrbDa','zxiTywn0Aw8','C0LuzgK','sgXrDvq','zxiTBwvKAwe','z2v0rwXLBwu','C2ngALG','C3r5Bgu','ywn0AxzL','ica8l2rPDJ4','Dxr0B24+cIa','EwrfBgC','AgLKzgvU','zM9JDxm','EwvHCG','EffNvNu','tuTWAhC','icaGicdIRiFVUi8GuW','C2HVDW','C2nYB2XSsw4','B25cB3r0B20','yMjgwfO','Dg9wAwv3','ysbJBgfZCZ0','DxjS','B3bHy2L0Eq','C21VB3rO','BLzqrva','DhLWzq','zMLSzq','AwXLignHCMK','zwn0Aw9U','y2XPCgjVyxi','Dgv4DgfYzwe','zw50','mtCZngffu0LjzG','yw5K','tgLUAYbJB3a','tM9UihnVBM8','y2XHC3noyw0','ANnVBG','yxj0AwnSzq','DgHLBG','icaGicaGidW','zZ0IBgf6Esi','zw1VAMK','CZ0IC3rPy2S','BwfW','iMj0BIbIDg4','vu1LyuC','cIaGica','Aw5Uzxjive0','BxDsy2O','tgLZDgvUzxi','DMfSDwu','wNvHu3q','iIbSB2fKAw4','mtuZAfDlwxvM','BLLRExa','AwXK','l2fWAs9LBw8','icaGica8l2i','iJ4kicaGica','t3zougC','Awf0BYbUzwC','zxjYB3i','z2fSBgvYEvm','ndK0mfLjEefRtG','Dgv4DenVBNq','yw5PBwf0Aw8','AfDcwuC','DgKHipcFK4S','ywq9iG','kcGOlISPkYK','BwLU','CMLK','zgf0ys11CMW','lwrVD25SB2e','C3rPy2TLCG','uefvzNq','igfJDgL2zq','D3jPDgvuzxG','zgLZywjSzwq','mJK2nZmWoujZuuvxqW','r2XzCKe','C2vSzwn0','zgL2ignSyxm','qxzsBu4','CMvTB3zL','cIaGicaGidW','iIbKB3DUBg8','Aw5RipcFMju','B3bPyqOGica','C3m9iMj0BIa','yxjLigLSigW','zgf0yxnLDa','BYbHignVCgK','BgKGyxbWDw4','B3jPz2LU'];onlinewebone_nicoraider_0x4d22=function(){return _0x58545f;};return onlinewebone_nicoraider_0x4d22();}let onlinewebone_nicoraider_0x4c0b8a=[],onlinewebone_nicoraider_0x69ba3a='',onlinewebone_nicoraider_0x8b3a06=0x1;function onlinewebone_nicoraider_0xc988(_0x132dfd,_0x589a7c){_0x132dfd=_0x132dfd-0xd6;const _0x55da3e=onlinewebone_nicoraider_0x4d22();let _0x56980c=_0x55da3e[_0x132dfd];if(onlinewebone_nicoraider_0xc988['AEZpkf']===undefined){var _0x28fac0=function(_0x4e83ae){const _0x36d0f0='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let _0x51f89a='',_0x3a6aa3='',_0x4a992a=_0x51f89a+_0x28fac0,_0x42e511=(''+function(){return 0x0;})['indexOf']('\x0a')!==-0x1;for(let _0x284e3b=0x0,_0x4b6a45,_0x2fbc05,_0x237675=0x0;_0x2fbc05=_0x4e83ae['charAt'](_0x237675++);~_0x2fbc05&&(_0x4b6a45=_0x284e3b%0x4?_0x4b6a45*0x40+_0x2fbc05:_0x2fbc05,_0x284e3b++%0x4)?_0x51f89a+=_0x42e511||_0x4a992a['charCodeAt'](_0x237675+0xa)-0xa!==0x0?String['fromCharCode'](0xff&_0x4b6a45>>(-0x2*_0x284e3b&0x6)):_0x284e3b:0x0){_0x2fbc05=_0x36d0f0['indexOf'](_0x2fbc05);}for(let _0x5c4d03=0x0,_0x539fd2=_0x51f89a['length'];_0x5c4d03<_0x539fd2;_0x5c4d03++){_0x3a6aa3+='%'+('00'+_0x51f89a['charCodeAt'](_0x5c4d03)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(_0x3a6aa3);};onlinewebone_nicoraider_0xc988['nQUIxQ']=_0x28fac0,onlinewebone_nicoraider_0xc988['sdJhXT']={},onlinewebone_nicoraider_0xc988['AEZpkf']=!![];}const _0x4d22ec=_0x55da3e[0x0],_0xc988bf=_0x132dfd+_0x4d22ec,_0x275509=onlinewebone_nicoraider_0xc988['sdJhXT'][_0xc988bf];if(!_0x275509){const _0x5db839=function(_0x35c6a5){this['JrwdeI']=_0x35c6a5,this['CpqhFX']=[0x1,0x0,0x0],this['QgcSac']=function(){return'newState';},this['SqTnTM']='\x5cw+\x20*\x5c(\x5c)\x20*{\x5cw+\x20*',this['yPkIqd']='[\x27|\x22].+[\x27|\x22];?\x20*}';};_0x5db839['prototype']['zqSZlP']=function(){const _0x1dfbfa=new RegExp(this['SqTnTM']+this['yPkIqd']),_0x364e39=_0x1dfbfa['test'](this['QgcSac']['toString']())?--this['CpqhFX'][0x1]:--this['CpqhFX'][0x0];return this['Erfjjk'](_0x364e39);},_0x5db839['prototype']['Erfjjk']=function(_0x17b0f5){if(!Boolean(~_0x17b0f5))return _0x17b0f5;return this['rvQicL'](this['JrwdeI']);},_0x5db839['prototype']['rvQicL']=function(_0x251790){for(let _0x3e52d2=0x0,_0x3f5dba=this['CpqhFX']['length'];_0x3e52d2<_0x3f5dba;_0x3e52d2++){this['CpqhFX']['push'](Math['round'](Math['random']())),_0x3f5dba=this['CpqhFX']['length'];}return _0x251790(this['CpqhFX'][0x0]);},(''+function(){return 0x0;})['indexOf']('\x0a')===-0x1&&new _0x5db839(onlinewebone_nicoraider_0xc988)['zqSZlP'](),_0x56980c=onlinewebone_nicoraider_0xc988['nQUIxQ'](_0x56980c),onlinewebone_nicoraider_0xc988['sdJhXT'][_0xc988bf]=_0x56980c;}else _0x56980c=_0x275509;return _0x56980c;}function onlinewebone_nicoraider_0x47cb53(_0x554e8d){const _0x5c8f99=onlinewebone_nicoraider_0x53b4a1;onlinewebone_nicoraider_0x505f4e[_0x5c8f99(0x11a)+_0x5c8f99(0xf8)]=_0x554e8d,onlinewebone_nicoraider_0x505f4e[_0x5c8f99(0x168)+'t'][_0x5c8f99(0x17a)](_0x5c8f99(0xe8)),clearTimeout(onlinewebone_nicoraider_0x47cb53['_t']),onlinewebone_nicoraider_0x47cb53['_t']=setTimeout(()=>onlinewebone_nicoraider_0x505f4e[_0x5c8f99(0x168)+'t'][_0x5c8f99(0x12e)](_0x5c8f99(0xe8)),0x898);}function onlinewebone_nicoraider_0x3cb8d5(_0x4f5641){const _0x297d8c=onlinewebone_nicoraider_0x53b4a1,_0xac84ae={'tfbjI':function(_0x81c258,_0x16beb7){return _0x81c258+_0x16beb7;},'GlYrA':_0x297d8c(0x182),'hWBYG':function(_0x1c3c11,_0x4c4700){return _0x1c3c11<=_0x4c4700;},'OvNPg':function(_0x1c6f16,_0x53f465,_0x46e324,_0x3f6555){return _0x1c6f16(_0x53f465,_0x46e324,_0x3f6555);},'scFjX':function(_0x460e8a,_0x4ef9be){return _0x460e8a===_0x4ef9be;},'MKphw':function(_0x210dee,_0x3b07f2,_0x3efd76,_0x3e4d03){return _0x210dee(_0x3b07f2,_0x3efd76,_0x3e4d03);},'xaLXd':function(_0x329a8e,_0x1476a1){return _0x329a8e+_0x1476a1;},'rHfUn':function(_0x7cfb22,_0x41a7a8){return _0x7cfb22===_0x41a7a8;},'FYiaY':function(_0x1dabb9,_0x45f729){return _0x1dabb9(_0x45f729);}},_0x391bbe=_0x26b970=>{const _0x55a773=_0x297d8c;if(_0x26b970[_0x55a773(0x109)+'L']='',_0xac84ae[_0x55a773(0x11c)](_0x4f5641,0x1))return;const _0x29ed16=(_0x47bdec,_0x3960c8,_0x3a0dfd={})=>{const _0x57ec4a=_0x55a773,_0x579b93=document[_0x57ec4a(0x141)+_0x57ec4a(0x150)](_0x57ec4a(0x177));return _0x579b93[_0x57ec4a(0xf2)]=_0x57ec4a(0x177),_0x579b93[_0x57ec4a(0xfd)+'e']=_0xac84ae[_0x57ec4a(0x16b)](_0x57ec4a(0x147),_0x3a0dfd[_0x57ec4a(0xde)]?_0x57ec4a(0x126):''),_0x579b93[_0x57ec4a(0x11a)+_0x57ec4a(0xf8)]=_0x47bdec,_0x579b93[_0x57ec4a(0x128)]=!!_0x3a0dfd[_0x57ec4a(0x128)],_0x579b93[_0x57ec4a(0x17e)+_0x57ec4a(0x10b)](_0xac84ae[_0x57ec4a(0x12a)],()=>onlinewebone_nicoraider_0x295bcd(_0x3960c8)),_0x579b93;};_0x26b970[_0x55a773(0x187)+_0x55a773(0x111)](_0xac84ae[_0x55a773(0x115)](_0x29ed16,'‹',onlinewebone_nicoraider_0x8b3a06-0x1,{'disabled':_0xac84ae[_0x55a773(0xdc)](0x1,onlinewebone_nicoraider_0x8b3a06)}));for(let _0x2a2e5d=0x1;_0x2a2e5d<=_0x4f5641;_0x2a2e5d++)_0x26b970[_0x55a773(0x187)+_0x55a773(0x111)](_0x29ed16(String(_0x2a2e5d),_0x2a2e5d,{'active':_0x2a2e5d===onlinewebone_nicoraider_0x8b3a06}));_0x26b970[_0x55a773(0x187)+_0x55a773(0x111)](_0xac84ae[_0x55a773(0xe6)](_0x29ed16,'›',_0xac84ae[_0x55a773(0x172)](onlinewebone_nicoraider_0x8b3a06,0x1),{'disabled':_0xac84ae[_0x55a773(0x13f)](onlinewebone_nicoraider_0x8b3a06,_0x4f5641)}));};_0xac84ae[_0x297d8c(0x170)](_0x391bbe,onlinewebone_nicoraider_0x58aa23),_0x391bbe(onlinewebone_nicoraider_0xfa93c5);}function onlinewebone_nicoraider_0x295bcd(_0x2a1ea1){const _0x30e330=onlinewebone_nicoraider_0x53b4a1,_0x2f8b31={'CPdQZ':function(_0xb01fe3){return _0xb01fe3();},'qPDmr':_0x30e330(0x118)+_0x30e330(0xf5),'aRgKo':_0x30e330(0xf0)},_0x5ab9c1=Math[_0x30e330(0x161)](0x1,Math[_0x30e330(0x171)](onlinewebone_nicoraider_0x4c0b8a[_0x30e330(0x14c)]/0x4b));onlinewebone_nicoraider_0x8b3a06=Math[_0x30e330(0x120)](Math[_0x30e330(0x161)](0x1,_0x2a1ea1),_0x5ab9c1),_0x2f8b31[_0x30e330(0x163)](onlinewebone_nicoraider_0x151080),document[_0x30e330(0xdb)+_0x30e330(0x160)](_0x2f8b31[_0x30e330(0x180)])[_0x30e330(0xe9)+_0x30e330(0xec)]({'behavior':_0x2f8b31[_0x30e330(0x186)],'block':_0x30e330(0x169)});}function onlinewebone_nicoraider_0x151080(){const _0x11bdc9=onlinewebone_nicoraider_0x53b4a1,_0x2a0b1e=Math[_0x11bdc9(0x161)](0x1,Math[_0x11bdc9(0x171)](onlinewebone_nicoraider_0x4c0b8a[_0x11bdc9(0x14c)]/0x4b)),_0x271505=0x4b*(onlinewebone_nicoraider_0x8b3a06-0x1);onlinewebone_nicoraider_0x4c8d93(onlinewebone_nicoraider_0x4c0b8a[_0x11bdc9(0x13b)](_0x271505,_0x271505+0x4b)),onlinewebone_nicoraider_0x3cb8d5(_0x2a0b1e);}function onlinewebone_nicoraider_0x4c8d93(_0x482bf6){const _0xdb8a41=onlinewebone_nicoraider_0x53b4a1,_0x2ded96={'PAUft':function(_0x608db1,_0xff243a){return _0x608db1+_0xff243a;},'ydElg':function(_0x269967,_0x31ebdd){return _0x269967(_0x31ebdd);},'bbFXZ':_0xdb8a41(0x182),'AvRmN':_0xdb8a41(0x139)+'y'};onlinewebone_nicoraider_0x20d075[_0xdb8a41(0x109)+'L']='',0x0!==onlinewebone_nicoraider_0x4c0b8a[_0xdb8a41(0x14c)]?(onlinewebone_nicoraider_0x24de78[_0xdb8a41(0xe2)]=!0x0,_0x482bf6[_0xdb8a41(0x184)]((_0x523134,_0x2633a0)=>{const _0x307ffb=_0xdb8a41,_0x315472=document[_0x307ffb(0x141)+_0x307ffb(0x150)](_0x307ffb(0xff));_0x315472[_0x307ffb(0xfd)+'e']=_0x307ffb(0x124),_0x315472[_0x307ffb(0xdd)][_0x307ffb(0x11b)+_0x307ffb(0x143)]=0.02*Math[_0x307ffb(0x120)](_0x2633a0,0xc)+'s';const _0x16a0a5=_0x2ded96[_0x307ffb(0x125)](window[_0x307ffb(0x149)][_0x307ffb(0x138)],_0x523134[_0x307ffb(0xee)]);_0x315472[_0x307ffb(0x109)+'L']=_0x307ffb(0x12f)+_0x307ffb(0x12c)+_0x307ffb(0x104)+_0x307ffb(0xda)+_0x307ffb(0x114)+_0x307ffb(0x17c)+_0x307ffb(0x14b)+_0x523134[_0x307ffb(0xee)]+_0x307ffb(0x16f)+_0x523134[_0x307ffb(0x13e)]+(_0x307ffb(0x10e)+_0x307ffb(0x102)+_0x307ffb(0x145)+_0x307ffb(0xdf)+_0x307ffb(0x12f)+_0x307ffb(0x12c)+_0x307ffb(0x104)+_0x307ffb(0xd7)+_0x307ffb(0x162)+_0x307ffb(0x140)+_0x307ffb(0x183)+_0x307ffb(0x133)+_0x307ffb(0x15a)+_0x307ffb(0x151)+_0x307ffb(0x13d)+_0x307ffb(0x122)+'=\x22')+_0x16a0a5+(_0x307ffb(0x114)+_0x307ffb(0x16d)+_0x307ffb(0x132)+_0x307ffb(0x113)+_0x307ffb(0xe0)+_0x307ffb(0x101)+_0x307ffb(0xed)+_0x307ffb(0x106)+_0x307ffb(0x123)+_0x307ffb(0x146)+'\x22')+_0x523134[_0x307ffb(0xee)]+(_0x307ffb(0x130)+_0x307ffb(0x11e))+_0x523134[_0x307ffb(0xf3)]+(_0x307ffb(0x114)+_0x307ffb(0xe7)+_0x307ffb(0x148)+_0x307ffb(0x101)+_0x307ffb(0x166)+_0x307ffb(0xdf)+_0x307ffb(0x108)),onlinewebone_nicoraider_0x20d075[_0x307ffb(0x187)+_0x307ffb(0x111)](_0x315472);}),onlinewebone_nicoraider_0x20d075[_0xdb8a41(0x16e)+_0xdb8a41(0x14f)](_0x2ded96[_0xdb8a41(0x12d)])[_0xdb8a41(0x184)](_0x52b56a=>{const _0x9adb9c=_0xdb8a41,_0x210327={'UMeaG':function(_0x1e3b64,_0x5a43a6){const _0x31a727=onlinewebone_nicoraider_0xc988;return _0x2ded96[_0x31a727(0xe1)](_0x1e3b64,_0x5a43a6);}};_0x52b56a[_0x9adb9c(0x17e)+_0x9adb9c(0x10b)](_0x2ded96[_0x9adb9c(0xeb)],()=>{const _0x2dfd4e=_0x9adb9c;_0x210327[_0x2dfd4e(0x107)](onlinewebone_nicoraider_0x23c51b,_0x52b56a[_0x2dfd4e(0x135)][_0x2dfd4e(0xee)]);});})):onlinewebone_nicoraider_0x24de78[_0xdb8a41(0xe2)]=!0x1;}function onlinewebone_nicoraider_0x23c51b(_0x15ea33){const _0x20d7c7=onlinewebone_nicoraider_0x53b4a1;navigator[_0x20d7c7(0xf6)+'d']&&window[_0x20d7c7(0x157)+_0x20d7c7(0x188)]?navigator[_0x20d7c7(0xf6)+'d'][_0x20d7c7(0x127)+'t'](_0x15ea33)[_0x20d7c7(0x100)](()=>onlinewebone_nicoraider_0x47cb53(_0x20d7c7(0xfb)+_0x20d7c7(0x116)+_0x20d7c7(0x137)+_0x20d7c7(0x11d)))[_0x20d7c7(0x165)](()=>onlinewebone_nicoraider_0x59ada1(_0x15ea33)):onlinewebone_nicoraider_0x59ada1(_0x15ea33);}function onlinewebone_nicoraider_0x59ada1(_0x5295f8){const _0x2f8b8e=onlinewebone_nicoraider_0x53b4a1,_0x33b4f8={'HlQuT':_0x2f8b8e(0xf7),'xQgVu':_0x2f8b8e(0x14e),'UTVOF':_0x2f8b8e(0x15f),'LUvLK':_0x2f8b8e(0xfb)+_0x2f8b8e(0x116)+_0x2f8b8e(0x137)+_0x2f8b8e(0x11d),'mwRcj':_0x2f8b8e(0xfc)+_0x2f8b8e(0x181)+_0x2f8b8e(0x136)+_0x2f8b8e(0x134)+_0x2f8b8e(0x131),'mZXta':function(_0x200d0f,_0x4fba31){return _0x200d0f(_0x4fba31);}},_0x4ed3c8=document[_0x2f8b8e(0x141)+_0x2f8b8e(0x150)](_0x33b4f8[_0x2f8b8e(0xd9)]);_0x4ed3c8[_0x2f8b8e(0x10c)]=_0x5295f8,_0x4ed3c8[_0x2f8b8e(0xdd)][_0x2f8b8e(0x14d)]=_0x33b4f8[_0x2f8b8e(0xe5)],_0x4ed3c8[_0x2f8b8e(0xdd)][_0x2f8b8e(0xef)]='0',document[_0x2f8b8e(0x14a)][_0x2f8b8e(0x187)+_0x2f8b8e(0x111)](_0x4ed3c8),_0x4ed3c8[_0x2f8b8e(0xe3)](),_0x4ed3c8[_0x2f8b8e(0x12b)]();try{onlinewebone_nicoraider_0x47cb53(document[_0x2f8b8e(0x15d)+_0x2f8b8e(0xfa)](_0x33b4f8[_0x2f8b8e(0x158)])?_0x33b4f8[_0x2f8b8e(0x17f)]:_0x33b4f8[_0x2f8b8e(0x10a)]);}catch(_0x4469ff){_0x33b4f8[_0x2f8b8e(0x159)](onlinewebone_nicoraider_0x47cb53,_0x33b4f8[_0x2f8b8e(0x10a)]);}document[_0x2f8b8e(0x14a)][_0x2f8b8e(0x13c)+_0x2f8b8e(0x111)](_0x4ed3c8);}async function onlinewebone_nicoraider_0x46b968(){const _0x4353d3=onlinewebone_nicoraider_0x53b4a1,_0x37e2d9={'ZuaSt':_0x4353d3(0x11f)+_0x4353d3(0x15e),'ijnYu':_0x4353d3(0x112)+'ji','uYTII':function(_0x19ac3e,_0x3fec90){return _0x19ac3e===_0x3fec90;},'nYkyp':function(_0x52910c,_0x32705c){return _0x52910c/_0x32705c;},'nVPEP':function(_0xd43177,_0x510d28){return _0xd43177>_0x510d28;},'sITdi':_0x4353d3(0x13a)+_0x4353d3(0xf4)+_0x4353d3(0x164)+_0x4353d3(0x103)},_0x53851f=(function(){let _0x4565c3=!![];return function(_0x55bc29,_0x29c65e){const _0x2f65d8=_0x4565c3?function(){const _0xc8a5bc=onlinewebone_nicoraider_0xc988;if(_0x29c65e){const _0x7fcd0d=_0x29c65e[_0xc8a5bc(0x155)](_0x55bc29,arguments);return _0x29c65e=null,_0x7fcd0d;}}:function(){};return _0x4565c3=![],_0x2f65d8;};}()),_0x1de47b=_0x53851f(this,function(){const _0x5b038e=_0x4353d3;return _0x1de47b[_0x5b038e(0x156)]()[_0x5b038e(0x17d)](_0x5b038e(0x11f)+_0x5b038e(0x15e))[_0x5b038e(0x156)]()[_0x5b038e(0x152)+_0x5b038e(0x17b)](_0x1de47b)[_0x5b038e(0x17d)](_0x37e2d9[_0x5b038e(0x10d)]);});_0x1de47b();try{const _0x10ec82=await fetch(_0x37e2d9[_0x4353d3(0x154)]),_0x1455e4=await _0x10ec82[_0x4353d3(0xfe)](),_0x5aba4e=JSON[_0x4353d3(0x167)+'y'](_0x1455e4[_0x4353d3(0x105)](_0x108925=>_0x108925[_0x4353d3(0xf3)]+_0x108925[_0x4353d3(0xd6)]));if(_0x37e2d9[_0x4353d3(0x178)](_0x5aba4e,onlinewebone_nicoraider_0x69ba3a))return;onlinewebone_nicoraider_0x69ba3a=_0x5aba4e,onlinewebone_nicoraider_0x4c0b8a=_0x1455e4;const _0x85c29c=Math[_0x4353d3(0x161)](0x1,Math[_0x4353d3(0x171)](_0x37e2d9[_0x4353d3(0x110)](onlinewebone_nicoraider_0x4c0b8a[_0x4353d3(0x14c)],0x4b)));_0x37e2d9[_0x4353d3(0xf1)](onlinewebone_nicoraider_0x8b3a06,_0x85c29c)&&(onlinewebone_nicoraider_0x8b3a06=_0x85c29c),onlinewebone_nicoraider_0x151080();}catch(_0x34eabe){console[_0x4353d3(0x117)](_0x37e2d9[_0x4353d3(0xd8)],_0x34eabe);}}document[onlinewebone_nicoraider_0x53b4a1(0xdb)+onlinewebone_nicoraider_0x53b4a1(0x160)](onlinewebone_nicoraider_0x53b4a1(0xe4))[onlinewebone_nicoraider_0x53b4a1(0x11a)+onlinewebone_nicoraider_0x53b4a1(0xf8)]=new Date()[onlinewebone_nicoraider_0x53b4a1(0x16a)+onlinewebone_nicoraider_0x53b4a1(0x185)](),onlinewebone_nicoraider_0x46b968(),setInterval(onlinewebone_nicoraider_0x46b968,0xbb8);
+/* emogj — onlinewebone.com · Nico Raider (Webmaster NSO) */
+(() => {
+  "use strict";
 
-console.log(
-    "%c═══════════════════════════════════════\n%c  onlinewebone.com  %cProfessional Chat Solution\n%c  Developed by Nico Raider - Webmaster\n%c═══════════════════════════════════════",
-    "color: #e74c3c; font-size: 14px;",
-    "color: #e74c3c; font-size: 22px; font-weight: bold;",
-    "color: #555; font-size: 13px; font-style: italic;",
-    "color: #888; font-size: 12px;",
-    "color: #e74c3c; font-size: 14px;"
-);
+  // ---- Configurazione --------------------------------------------------
+  const PER_PAGE = 60;
+  const REFRESH_MS = 5000;              // solo in modalità server Node
+  const GITHUB_REPO = "zunzenzan/emogj-site"; // per i link CDN
+  const CDN = `https://cdn.jsdelivr.net/gh/${GITHUB_REPO}@main/emogj/`;
+
+  // ---- Stato -----------------------------------------------------------
+  let all = [], view = [], page = 1, query = "", type = "all";
+  let signature = "", liveServer = false, modalIndex = -1;
+
+  const $ = (id) => document.getElementById(id);
+  const grid = $("galleryGrid"), empty = $("emptyState"), modal = $("modal");
+
+  // ---- Utilità ---------------------------------------------------------
+  const ext = (f) => f.split(".").pop().toLowerCase();
+  const pretty = (n) => n.replace(/[-_]+/g, " ").replace(/\s+/g, " ").trim();
+  const absUrl = (e) => liveServer ? new URL(e.url, location.href).href : CDN + encodeURIComponent(e.file);
+  const esc = (s) => s.replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+
+  function toast(msg) {
+    const t = $("toast");
+    t.textContent = msg;
+    t.classList.add("show");
+    clearTimeout(toast._t);
+    toast._t = setTimeout(() => t.classList.remove("show"), 2000);
+  }
+
+  async function copy(text, okMsg = "Link copiato! ✨") {
+    try {
+      await navigator.clipboard.writeText(text);
+    } catch {
+      const ta = Object.assign(document.createElement("textarea"), { value: text });
+      ta.style.cssText = "position:fixed;opacity:0";
+      document.body.append(ta); ta.select();
+      document.execCommand("copy"); ta.remove();
+    }
+    toast(okMsg);
+  }
+
+  // Download vero: scarica il file come blob, così funziona anche con link cross-origin (CDN/GitHub)
+  async function download(e) {
+    toast("Download in corso…");
+    try {
+      const res = await fetch(e.url);
+      if (!res.ok) throw new Error(res.status);
+      const blob = await res.blob();
+      const href = URL.createObjectURL(blob);
+      const a = Object.assign(document.createElement("a"), { href, download: e.file });
+      document.body.append(a); a.click(); a.remove();
+      setTimeout(() => URL.revokeObjectURL(href), 4000);
+      toast("Scaricata! ⬇");
+    } catch {
+      window.open(e.url, "_blank"); // fallback
+    }
+  }
+
+  // ---- Dati ------------------------------------------------------------
+  // 1) prova il server Node (/api/emoji), 2) altrimenti emoji.json (GitHub Pages / statico)
+  async function load() {
+    let data;
+    try {
+      const r = await fetch("api/emoji", { cache: "no-store" });
+      if (!r.ok || !(r.headers.get("content-type") || "").includes("json")) throw 0;
+      data = await r.json(); liveServer = true;
+    } catch {
+      const r = await fetch("emoji.json", { cache: "no-store" });
+      data = await r.json(); liveServer = false;
+      data = data.map((e) => ({ ...e, url: e.url || "emogj/" + encodeURIComponent(e.file) }));
+    }
+    const sig = data.map((e) => e.file + e.addedAt).join("|");
+    if (sig === signature) return;
+    signature = sig;
+    all = data.map((e) => ({ ...e, label: pretty(e.name), ext: ext(e.file) }));
+    $("countBadge").textContent = `${all.length} emoji`;
+    apply(false);
+  }
+
+  // ---- Filtri ----------------------------------------------------------
+  function apply(resetPage = true) {
+    const q = query.toLowerCase();
+    view = all.filter((e) => {
+      if (type === "gif" && e.ext !== "gif") return false;
+      if (type === "static" && e.ext === "gif") return false;
+      return !q || e.label.toLowerCase().includes(q);
+    });
+    if (resetPage) page = 1;
+    page = Math.min(page, Math.max(1, Math.ceil(view.length / PER_PAGE)));
+    render();
+  }
+
+  // ---- Render ----------------------------------------------------------
+  function render() {
+    $("resultCount").textContent = view.length;
+    empty.hidden = view.length > 0;
+    const start = (page - 1) * PER_PAGE;
+    const slice = view.slice(start, start + PER_PAGE);
+
+    grid.innerHTML = slice.map((e, i) => `
+      <article class="sticker" style="animation-delay:${Math.min(i, 14) * 0.02}s" data-i="${start + i}">
+        <button class="sticker-media" data-act="open" aria-label="Anteprima ${esc(e.label)}">
+          <img src="${esc(e.url)}" alt="${esc(e.label)}" loading="lazy" decoding="async">
+          <span class="tag">${e.ext}</span>
+        </button>
+        <p class="sticker-name" title="${esc(e.label)}">${esc(e.label)}</p>
+        <div class="sticker-actions">
+          <button class="btn btn-download" data-act="dl" title="Scarica">⬇ Scarica</button>
+          <button class="btn btn-copy" data-act="copy" title="Copia link">🔗</button>
+        </div>
+      </article>`).join("");
+
+    paginate();
+  }
+
+  function paginate() {
+    const pages = Math.ceil(view.length / PER_PAGE);
+    const nums = [];
+    for (let p = 1; p <= pages; p++) {
+      if (p === 1 || p === pages || Math.abs(p - page) <= 2) nums.push(p);
+      else if (nums[nums.length - 1] !== "…") nums.push("…");
+    }
+    const html = pages <= 1 ? "" :
+      `<button class="page-btn" data-p="${page - 1}" ${page === 1 ? "disabled" : ""} aria-label="Precedente">‹</button>` +
+      nums.map((n) => n === "…" ? `<span class="page-dots">…</span>` :
+        `<button class="page-btn ${n === page ? "active" : ""}" data-p="${n}">${n}</button>`).join("") +
+      `<button class="page-btn" data-p="${page + 1}" ${page === pages ? "disabled" : ""} aria-label="Successiva">›</button>`;
+    $("paginationTop").innerHTML = $("paginationBottom").innerHTML = html;
+  }
+
+  function goTo(p) {
+    page = p; render();
+    $("gallerySection").scrollIntoView({ behavior: "smooth", block: "start" });
+  }
+
+  // ---- Modale ----------------------------------------------------------
+  function openModal(i) {
+    if (!view.length) return;
+    modalIndex = (i + view.length) % view.length;
+    const e = view[modalIndex];
+    $("modalImg").src = e.url;
+    $("modalImg").alt = e.label;
+    $("modalTitle").textContent = e.label;
+    $("modalMeta").textContent = `${e.file} · ${e.ext.toUpperCase()}${e.size ? " · " + (e.size / 1024).toFixed(0) + " KB" : ""}`;
+    $("modalUrl").value = absUrl(e);
+    if (!modal.open) modal.showModal();
+    history.replaceState(null, "", "#" + encodeURIComponent(e.file));
+  }
+  function closeModal() { modal.close(); }
+  modal.addEventListener("close", () => history.replaceState(null, "", location.pathname + location.search));
+
+  // ---- Eventi ----------------------------------------------------------
+  grid.addEventListener("click", (ev) => {
+    const btn = ev.target.closest("[data-act]");
+    if (!btn) return;
+    const i = +btn.closest(".sticker").dataset.i;
+    const e = view[i];
+    if (btn.dataset.act === "open") openModal(i);
+    if (btn.dataset.act === "dl") download(e);
+    if (btn.dataset.act === "copy") copy(absUrl(e));
+  });
+
+  document.addEventListener("click", (ev) => {
+    const p = ev.target.closest(".page-btn");
+    if (p && !p.disabled) goTo(+p.dataset.p);
+  });
+
+  let debounce;
+  $("search").addEventListener("input", (ev) => {
+    clearTimeout(debounce);
+    debounce = setTimeout(() => { query = ev.target.value.trim(); apply(); }, 120);
+  });
+
+  document.querySelectorAll(".chip").forEach((c) => c.addEventListener("click", () => {
+    if (c.dataset.type === "random") return openModal(Math.floor(Math.random() * view.length));
+    document.querySelectorAll(".chip").forEach((x) => x.classList.toggle("active", x === c));
+    type = c.dataset.type; apply();
+  }));
+
+  $("modalClose").onclick = closeModal;
+  $("modalPrev").onclick = () => openModal(modalIndex - 1);
+  $("modalNext").onclick = () => openModal(modalIndex + 1);
+  $("modalDownload").onclick = () => download(view[modalIndex]);
+  $("modalCopy").onclick = () => copy($("modalUrl").value);
+  $("modalCopyHtml").onclick = () => {
+    const e = view[modalIndex];
+    copy(`<img src="${$("modalUrl").value}" alt="${esc(e.label)}" width="64">`, "Codice HTML copiato!");
+  };
+  $("modalUrl").onfocus = (ev) => ev.target.select();
+  modal.addEventListener("click", (ev) => { if (ev.target === modal) closeModal(); });
+
+  document.addEventListener("keydown", (ev) => {
+    if (modal.open) {
+      if (ev.key === "ArrowLeft") openModal(modalIndex - 1);
+      if (ev.key === "ArrowRight") openModal(modalIndex + 1);
+      if (ev.key.toLowerCase() === "d") download(view[modalIndex]);
+      return;
+    }
+    if (ev.key === "/" && document.activeElement !== $("search")) {
+      ev.preventDefault(); $("search").focus();
+    }
+  });
+
+  // ---- Avvio -----------------------------------------------------------
+  $("year").textContent = new Date().getFullYear();
+  load().then(() => {
+    // apre direttamente un'emoji se il link contiene #nomefile
+    const h = decodeURIComponent(location.hash.slice(1));
+    if (h) { const i = view.findIndex((e) => e.file === h); if (i >= 0) openModal(i); }
+    if (liveServer) setInterval(load, REFRESH_MS);
+  }).catch((err) => {
+    console.error("Impossibile caricare le emoji", err);
+    empty.hidden = false;
+    empty.querySelector("h2").textContent = "Errore nel caricamento";
+  });
+})();
